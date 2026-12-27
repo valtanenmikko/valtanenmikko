@@ -3,7 +3,7 @@
 Junior data engineer | Turku, Finland
 
 I graduated in December 2025 with a BBA in Data Engineering & AI from Turku University of Applied Sciences.
-I build data pipelines with Python and SQL, and I'm looking for my first permanent role in data engineering or AI, in Turku or remote.
+I build data pipelines with Python and SQL, and I'm looking for my first permanent role in data engineering or AI, in Turku (on-site or hybrid) or remote.
 
 ## Projects
 
