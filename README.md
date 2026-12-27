@@ -11,7 +11,7 @@ I build data pipelines with Python and SQL, and I'm looking for my first permane
 Tender and cost intelligence for infrastructure contractors. An ELT pipeline on Databricks with an LLM enrichment step, built on the medallion architecture.
 
 **[TurkuMove](https://turkumove.fi)**
-Interactive map of 250+ sports venues in Turku. Built and maintained by me, with real users.
+Interactive map of 330+ sports venues in Turku. Built and maintained by me, with real users.
 
 **[Portfolio](https://valtanenmikko.github.io/)**
 
