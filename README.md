@@ -17,7 +17,7 @@ Interactive map of 250+ sports venues in Turku. Built and maintained by me, with
 
 ## Tech
 
-Python · SQL · Databricks · Terraform · DuckDB · PostgreSQL · Apache Airflow · Pandas
+Python · SQL · Databricks · DuckDB · PostgreSQL · Apache Airflow · Pandas
 JavaScript · Node.js · Git · GitHub Actions
 
 ## Contact
